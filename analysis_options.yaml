@@ -1,0 +1,18 @@
+# Analyzer settings for the standalone Categories project.
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  errors:
+    # Flutter 3.50 deprecates `package:flutter/material.dart` in favour of the
+    # new `material_ui` package. This project keeps the classic import on
+    # purpose: the team repository may still run an older Flutter SDK, and
+    # `package:flutter/material.dart` keeps compiling on both.
+    deprecated_member_use: ignore
+  exclude:
+    - build/**
+    - android/**
+    - web/**
+
+linter:
+  rules:
+    public_member_api_docs: false
